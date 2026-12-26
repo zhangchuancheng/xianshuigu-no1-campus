@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+/建模源码/build/
+/校园实景资料/
+/*.html
+*.blend
+*.blend[0-9]*
